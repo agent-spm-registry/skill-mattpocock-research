@@ -1,0 +1,13 @@
+name: "research"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/engineering/research"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/engineering/research"
